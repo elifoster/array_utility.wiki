@@ -36,6 +36,7 @@ Gets the previous value in the Array. Unlike #next, this method will never retur
 
 #### Parameters
 * `single` [`Any`] The starting value.
+
 #### Return
 * [`Any`] The value directly before single.
 
