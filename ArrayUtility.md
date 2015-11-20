@@ -49,6 +49,6 @@ array = [1, 2, 3, 4, 5, 6]
 array.before(1)
 # => 6
 
-array.next(3)
+array.before(3)
 # => 2
 ```
