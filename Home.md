@@ -4,3 +4,4 @@ Welcome to the array_utility wiki!
 ### [[ArrayUtility]]
 * `next`
 * `before`
+* `prepend_capped`
